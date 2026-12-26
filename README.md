@@ -4,7 +4,7 @@ Welcome to my professional learning and project portfolio at the intersection of
 
 ## About Me
 
-I am a Nigerian legal professional with experience in legal research, legal drafting, corporate and commercial law, dispute resolution and regulatory compliance.
+I am a Nigerian legal professional with experience in legal research, legal drafting, corporate and commercial law, dispute resolution and regulatory compliance
 
 I hold an ISO/IEC 27001:2022 Lead Auditor certification and am currently developing practical skills in Artificial Intelligence, AI evaluation, Python programming and AI governance.
 
