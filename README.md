@@ -42,3 +42,9 @@ I am particularly interested in opportunities involving AI training, AI evaluati
 ## Disclaimer
 
 The projects and materials published in this repository are for educational and professional demonstration purposes. They do not constitute legal advice.
+## Current Learning Activities
+
+- Exploring Generative AI and Large Language Models.
+- Developing Python programming fundamentals.
+- Learning Git and GitHub.
+- Studying AI evaluation and responsible AI.
